@@ -1,0 +1,20 @@
+{
+    "compilerOptions": {
+        "lib": [
+            "deno.ns",
+            "deno.window"
+        ]
+    },
+    "tasks": {
+        "start": "deno run --allow-net --allow-env --allow-read main.ts",
+        "dev": "deno run --watch --allow-net --allow-env --allow-read main.ts"
+    },
+    "deploy": {
+      "org": "thenafi",
+      "app": "hospitable-webhook-tosupabase"
+    },
+    "imports": {
+        "@supabase/supabase-js": "npm:@supabase/supabase-js@2",
+        "std/dotenv": "https://deno.land/std@0.208.0/dotenv/load.ts"
+    }
+}
